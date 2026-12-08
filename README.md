@@ -38,7 +38,7 @@ Currently, I'm pursuing the **OCSP (Offensive Cyber Security Professional) cours
 - Wireshark
 - Gobuster
 - SQLmap
-
+- frida
 **Programming & Scripting**
 - Python
 - Bash Scripting
